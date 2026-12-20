@@ -7,55 +7,46 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Rubik:wght@500;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style-5.css">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <canvas id="c" aria-label="Scarlet Swing game view" role="img"></canvas>
 <div class="dots"></div>
-<div id="cross" class="hide"></div>
-<div id="alt" class="hide">↓ <span id="altN">0</span> m</div>
 <div class="frame"></div>
 
-<div class="cap hide" id="hudL"><small>SPEED m/s</small><span id="score">0</span></div>
-<div class="cap hide" id="hudR"><small>RESCUED</small><span id="best">0</span></div>
+<div class="cap hide" id="hudL"><small>SCORE</small><span id="score">0</span></div>
+<div class="cap hide" id="hudR"><small>BEST</small><span id="best">0</span></div>
 <div class="cap hide" id="chain">WEB CHAIN x<span id="chainN">2</span>!</div>
 <div class="cap hide" id="flash">SHOOT A WEB!</div>
-<div class="hide" id="hint" aria-label="Controls">
-  <span class="k"><kbd>MOUSE</kbd>look</span>
-  <span class="k"><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd>run (speeds up)</span>
-  <span class="k"><kbd>SPACE</kbd>jump / let go</span>
-  <span class="k" data-st="web"><kbd>CLICK</kbd><kbd>SHIFT</kbd>hold: web</span>
-  <span class="k"><kbd>W</kbd>pump</span>
-  <span class="k" data-st="climb"><kbd>W</kbd>at wall: climb</span>
-  <span class="k" data-st="hang"><kbd>C</kbd>hang</span>
-</div>
+<div class="cap hide" id="hint">← → RUN &nbsp;·&nbsp; SPACE JUMP &nbsp;·&nbsp; HOLD SHIFT / F / CLICK = WEB</div>
 
 <div class="screen" id="menu">
   <div>
     <h1 class="title">SCARLET<br>SWING</h1>
-    <div class="sub">SAVE THE CITY. FOLLOW THE ARROWS.</div>
+    <div class="sub">HANG FROM THE SKY. RUN THE ROOFTOPS!</div>
   </div>
   <div class="stack">
     <div class="chips" aria-label="Controls">
-      <span class="chip"><b>FOLLOW</b>the yellow arrows to each emergency</span>
-      <span class="chip"><b>RESCUE</b>reach people: crashes, fires, falls, stranded</span>
-      <span class="chip"><b>EAT</b>grab green-glow food to keep your energy up</span>
-      <span class="chip"><b>CLICK / SHIFT</b>web swing</span>
-      <span class="chip"><b>W AT WALL</b>climb fast</span>
-      <span class="chip"><b>RIVER</b>swim · SPACE to leap out</span>
+      <span class="chip"><b>← →</b>or A D · run</span>
+      <span class="chip"><b>SPACE</b>jump (or let go of the web)</span>
+      <span class="chip"><b>HOLD SHIFT / F / CLICK</b>shoot web</span>
+      <span class="chip"><b>W S</b>reel in / out</span>
     </div>
     <button class="btn" id="startBtn" type="button">START!</button>
   </div>
 </div>
 
+<div class="screen hide" id="over">
+  <svg viewBox="0 0 520 300" aria-hidden="true"><polygon id="burst" fill="#ffe600" stroke="#0b0020" stroke-width="9" stroke-linejoin="round"/><text x="260" y="178" text-anchor="middle" font-family="Bangers, Impact, sans-serif" font-size="104" fill="#ff1a2d" stroke="#0b0020" stroke-width="9" paint-order="stroke fill" letter-spacing="3" id="overWord">AAAH!</text></svg>
+  <div class="big" id="overTxt">SCORE 0</div>
+  <button class="btn" id="retryBtn" type="button">RETRY!</button>
+</div>
 
-<div id="mission"><div class="mt" id="mTitle"></div><div class="mp" id="mPlace"></div><div class="mrow"><span id="mDist"></span><span id="mTime"></span></div><div class="mbar"><i id="mBar"></i></div><div class="mbar g"><i id="mProg"></i></div><div class="ms" id="mState"></div></div>
-<div id="wp"><i class="ic"></i><i class="ar"></i><b class="d"></b></div>
-<div id="fwp" class="food"><i class="ic"></i><i class="ar"></i><b class="d"></b></div>
-<canvas id="radar" class="hide" width="150" height="150"></canvas>
-<div id="energy" class="hide"><small>ENERGY</small><div class="eb"><i id="eBar"></i></div><span id="eNum">100</span></div>
-<div id="banner" class="hide"><div id="bTxt"></div><div id="bSub"></div></div>
-<script src="three.min.js"></script>
-<script src="game-5.js"></script>
+<button class="tbtn hide" id="tl" aria-label="Run left" type="button">◀</button>
+<button class="tbtn hide" id="tr" aria-label="Run right" type="button">▶</button>
+<button class="tbtn hide" id="tj" aria-label="Jump" type="button">JUMP</button>
+<button class="tbtn hide" id="tw" aria-label="Shoot web" type="button">WEB</button>
+
+<script src="game.js"></script>
 </body>
 </html>
