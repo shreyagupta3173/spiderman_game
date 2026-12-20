@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Scarlet Swing</title>
+<meta name="claude:search" content="Scarlet Swing is a neon comic-book side-scrolling web-swinging game. You play a man in a red suit who runs and jumps across rooftops with the keyboard and shoots webs to hang and swing from the sky and buildings. High-saturation neon colors, halftone dots, thick ink outlines and comic sound-effect bursts. Similar to a superhero swinging platformer or endless runner.">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Rubik:wght@500;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style-3.css">
+</head>
+<body>
+<canvas id="c" aria-label="Scarlet Swing game view" role="img"></canvas>
+<div class="dots"></div>
+<div id="cross" class="hide"></div>
+<div id="alt" class="hide">↓ <span id="altN">0</span> m</div>
+<div class="frame"></div>
+
+<div class="cap hide" id="hudL"><small>SPEED m/s</small><span id="score">0</span></div>
+<div class="cap hide" id="hudR"><small>TOP SPEED</small><span id="best">0</span></div>
+<div class="cap hide" id="chain">WEB CHAIN x<span id="chainN">2</span>!</div>
+<div class="cap hide" id="flash">SHOOT A WEB!</div>
+<div class="cap hide" id="hint">W INTO WALL = CLIMB &nbsp;·&nbsp; HOLD CLICK = WEB &nbsp;·&nbsp; C = HANG &nbsp;·&nbsp; SPACE JUMP</div>
+
+<div class="screen" id="menu">
+  <div>
+    <h1 class="title">SCARLET<br>SWING</h1>
+    <div class="sub">SWING THE 3D CITY AT SUNSET</div>
+  </div>
+  <div class="stack">
+    <div class="chips" aria-label="Controls">
+      <span class="chip"><b>MOUSE</b>look 360° (or arrows)</span>
+      <span class="chip"><b>W A S D</b>run / steer in air</span>
+      <span class="chip"><b>SPACE</b>jump / let go / leap off wall</span>
+      <span class="chip"><b>HOLD CLICK / SHIFT / F</b>shoot web</span>
+      <span class="chip"><b>W INTO WALL</b>climb buildings</span>
+      <span class="chip"><b>C</b>hang from web (W/S reel)</span>
+    </div>
+    <button class="btn" id="startBtn" type="button">START!</button>
+  </div>
+</div>
+
+<script src="three.min.js"></script>
+<script src="game-3.js"></script>
+</body>
+</html>
